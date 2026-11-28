@@ -1,0 +1,24 @@
+{
+  "app": "Likhawat",
+  "updated_at": "2026-11-28",
+  "items": [
+    {
+      "id": "lk-001",
+      "category": "Shayari",
+      "mood": "Mohabbat & Dil",
+      "language": "Hinglish",
+      "text": "Kuch baatein lafzon mein nahi utarti, woh bas khamoshi mein mehsoos hoti hain.",
+      "author": "Likhawat Originals",
+      "hashtags": ["#Shayari", "#DilKiBaat", "#Likhawat"]
+    },
+    {
+      "id": "lk-002",
+      "category": "Daily Status",
+      "mood": "Subah & Raat",
+      "language": "Hindi",
+      "text": "नई सुबह नई उम्मीद के साथ आई है, आज कुछ अच्छा कर दिखाने का वक़्त है।",
+      "author": "Likhawat Daily",
+      "hashtags": ["#GoodMorning", "#SubahKaStatus", "#Likhawat"]
+    }
+  ]
+}
